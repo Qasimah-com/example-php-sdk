@@ -1,13 +1,13 @@
 {
     "name": "qasimha/demo-merchant-server",
-    "description": "Demo merchant backend for the Qasimha web demo stores, built on qasimha/php-sdk: holds the secret key, creates sessions, confirms orders, verifies webhooks.",
+    "description": "Demo merchant backend for the Qasimha web demo stores, built on qasimha/sdk: holds the secret key, creates sessions, confirms orders, verifies webhooks.",
     "type": "project",
     "license": "MIT",
     "require": {
         "php": ">=8.1",
         "ext-json": "*",
         "guzzlehttp/guzzle": "^7.9",
-        "qasimha/php-sdk": "*@dev"
+        "qasimha/sdk": "*@dev"
     },
     "repositories": [
         {

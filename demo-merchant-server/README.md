@@ -4,7 +4,7 @@ For the overall flow see [Getting started](../../../../docs/getting-started.md);
 configuring the SDK in your own server see the [PHP SDK README](../../README.md).
 
 The backend of the Angular and React demo stores, written with the Qasimha PHP SDK
-(`qasimha/php-sdk`) — the part every merchant writes, and the only place the secret key lives. It
+(`qasimha/sdk`) — the part every merchant writes, and the only place the secret key lives. It
 implements the same HTTP API as the Node reference
 ([`docs/demo-merchant-backend.md`](../../../../docs/demo-merchant-backend.md)), so the demo stores
 run unchanged against it; `GET /api/demo/info` answers `{ "mode": …, "backend": "php" }`.
